@@ -1,0 +1,11 @@
+version: 2
+authtoken: 2fbHBtFf33PTdVeXKN9TnQ6Hi53_7upoSEYYLr7XXax4o2Bgo
+tunnels:
+  radio:
+    proto: tcp
+    addr: 8000
+    remote_addr: careful-poodle-proven.ngrok-free.app:8000
+  web:
+    proto: tcp
+    addr: 8080
+    remote_addr: careful-poodle-proven.ngrok-free.app:8080
